@@ -15,9 +15,9 @@ Checked on 22 December 2026. The rules and the packages move fast, so open the l
 
 | Engine | Real program, fake model | Real account |
 |---|---|---|
-| Codex | Yes, on Linux. The sign-in page opens. | No |
-| GitHub Copilot | Yes, on Linux. The sign-in page opens. | No |
-| Claude | Yes, on Linux | No |
+| Codex | Yes, on Linux, Windows and Mac. On Linux, the sign-in page opens. | No |
+| GitHub Copilot | Yes, only on Linux. The sign-in page opens. | No |
+| Claude | Yes, on Linux, Windows and Mac | No |
 | Gemini | No. Only against a small stand-in for `agy`. | No |
 | OpenAI compatible | Against a fake server | No |
 

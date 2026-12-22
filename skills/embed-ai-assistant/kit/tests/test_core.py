@@ -2,6 +2,7 @@
 
 import asyncio
 import json
+import os
 import subprocess
 import sys
 import threading
@@ -297,7 +298,7 @@ def test_the_mcp_bridge_reaches_the_running_turn(make, notes):
     async def script(turn):
         url = assistant.bridge(turn.conversation_id)
         child = subprocess.Popen([sys.executable, "-I", mcp_bridge.__file__], stdin=subprocess.PIPE,
-                                 stdout=subprocess.PIPE, text=True, env={"ASSISTANT_BRIDGE_URL": url})
+                                 stdout=subprocess.PIPE, text=True, env={**os.environ, "ASSISTANT_BRIDGE_URL": url})
 
         def ask(method, **params):
             child.stdin.write(json.dumps({"jsonrpc": "2.0", "id": 1, "method": method, "params": params}) + "\n")
