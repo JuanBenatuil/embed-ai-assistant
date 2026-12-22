@@ -1,0 +1,12 @@
+{
+  "name": "embed-ai-assistant",
+  "description": "Put an AI assistant inside any app, on the user's own AI account.",
+  "owner": { "name": "JuanBenatuil" },
+  "plugins": [
+    {
+      "name": "embed-ai-assistant",
+      "source": "./",
+      "description": "Put an AI assistant inside any app, on the user's own AI account, acting through the app's own tools."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+fastapi>=0.115
+httpx>=0.27
+keyring>=25
+
+# Install only the AIs you offer. Codex and Copilot use experimental APIs: keep them pinned.
+# claude-agent-sdk>=0.2.202,<0.3
+# openai-codex-cli-bin==0.179.0
+# microsoft-copilot-sdk==2.0.16

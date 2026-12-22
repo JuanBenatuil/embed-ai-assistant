@@ -1,0 +1,6 @@
+-r ../../skills/embed-ai-assistant/kit/requirements.txt
+uvicorn>=0.30
+# The AIs this example offers. Remove the ones you do not want.
+claude-agent-sdk>=0.2.202,<0.3
+openai-codex-cli-bin==0.179.0
+microsoft-copilot-sdk==2.0.16

@@ -1,0 +1,10 @@
+{
+  "name": "embed-ai-assistant",
+  "description": "Put an AI assistant inside any app, on the user's own AI account, acting through the app's own tools.",
+  "version": "1.0.0",
+  "author": { "name": "JuanBenatuil" },
+  "homepage": "https://github.com/JuanBenatuil/embed-ai-assistant",
+  "repository": "https://github.com/JuanBenatuil/embed-ai-assistant",
+  "license": "MIT",
+  "keywords": ["ai-assistant", "agent", "codex", "copilot", "claude", "gemini", "mcp"]
+}
