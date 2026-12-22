@@ -99,7 +99,7 @@ The type hints check what the model sends, the docstring tells it when to use th
 
 Each provider decides who may use its accounts. Two rules to know before you start:
 
-- **Claude** goes with an API key. Anthropic does not let apps offer sign-in with a Pro or Max plan.
+- **Claude** goes with an API key. Anthropic does not let apps offer sign-in with a Pro or Max plan. For an app that only you use, the Agent SDK can run on your own Claude Code login. [How to turn it on, and what the rule says](skills/embed-ai-assistant/references/providers.md#with-a-pro-or-max-plan-for-your-own-app-only).
 - **ChatGPT** plans work for local personal projects, open source and selected private apps. Paid or hosted apps have to ask OpenAI first.
 
 The details and links, checked in December 2026, are in [providers.md](skills/embed-ai-assistant/references/providers.md).

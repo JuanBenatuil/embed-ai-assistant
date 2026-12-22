@@ -27,7 +27,27 @@ The program tests cover using a tool, answering, resuming after a restart, stopp
 
 Anthropic does not let developers offer claude.ai login in their apps, or send requests through Free, Pro or Max credentials on behalf of their users. So the kit asks for an API key from the [Claude Console](https://console.anthropic.com), and has no "Sign in with Claude" button. Do not add one, even if the user asks for it because another app has it: explain the rule and offer the key, or another AI.
 
-`own_login=True` uses the login that is already on the computer. It exists for a person's own tool. You may write "Claude" or "Powered by Claude" in the app, but not "Claude Code".
+You may write "Claude" or "Powered by Claude" in the app, but not "Claude Code".
+
+### With a Pro or Max plan, for your own app only
+
+The Claude Agent SDK can also run on the Claude Code login of the computer. Usage then counts against that person's plan instead of an API key. It is off by default. To turn it on:
+
+1. Install [Claude Code](https://code.claude.com/docs/en/setup), run `claude` in a terminal and sign in with the Pro or Max account. The sign-in happens there, never in your app.
+2. Check it with `claude auth status`.
+3. Change the engine and choose Claude in the chat:
+
+```python
+engines=[ClaudeEngine(own_login=True)]     # instead of ClaudeEngine()
+```
+
+The kit never sees or stores the login. It blanks `ANTHROPIC_API_KEY` for this engine, because a key in the environment would be billed instead of the plan. To sign out, run `claude auth logout`.
+
+**When to use it.** Only when the person who runs the app and the owner of the account are the same, on their own computer. As soon as anybody else uses the app, go back to `ClaudeEngine()` and let each person add their own key. That includes a small team.
+
+**What the rule says.** Anthropic [asks developers](https://code.claude.com/docs/en/legal-and-compliance) who build with the Agent SDK to use API keys. It does not permit offering claude.ai login in an app, or sending requests through Free, Pro, Max or Ultra credentials on behalf of the app's users. The same page says that plan limits assume "ordinary, individual usage of Claude Code and the Agent SDK". Using it for your own app is our reading of those two parts, not a permission Anthropic gives by name. The API key is the option without doubts.
+
+This option has not been tested with a real account.
 
 ## Codex
 

@@ -72,7 +72,7 @@ Abre http://127.0.0.1:8000, conecta una IA y pide algo. Los programas de las IAs
 
 Cada proveedor decide quién puede usar sus cuentas. Hay dos reglas que conviene saber antes de empezar:
 
-- **Claude** va con clave de API. Anthropic no permite que las apps ofrezcan iniciar sesión con un plan Pro o Max.
+- **Claude** va con clave de API. Anthropic no permite que las apps ofrezcan iniciar sesión con un plan Pro o Max. Para una app que usas solo tú, el Agent SDK puede funcionar con tu propio login de Claude Code. [Cómo activarlo y qué dice la regla](skills/embed-ai-assistant/references/providers.md#with-a-pro-or-max-plan-for-your-own-app-only).
 - Los planes de **ChatGPT** sirven para proyectos personales locales, código abierto y algunas apps privadas. Las apps pagadas o alojadas en un servidor tienen que pedirle permiso antes a OpenAI.
 
 Los detalles y enlaces, revisados en diciembre de 2026, están en [providers.md](skills/embed-ai-assistant/references/providers.md).
